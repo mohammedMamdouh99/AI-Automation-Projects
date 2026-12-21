@@ -19,7 +19,7 @@ This repository showcases real-world **AI and automation systems** built with **
 
 The projects focus on turning repetitive business processes into reliable automated workflows by combining AI reasoning, business logic, API integrations, structured data, and human-in-the-loop processes.
 
-> Built around real operational use cases at **the company**.
+> Built around real operational use cases in production environments.
 
 ---
 
@@ -53,9 +53,9 @@ Real-time AI moderation system for analyzing shipment chat messages and applying
 
 AI-powered HR email processing workflow that converts incoming requests into structured operational tasks.
 
-**Highlights:** Gmail monitoring · AI classification · Data extraction · the company tasks · Checklists · Automated responses
+**Highlights:** Gmail monitoring · AI classification · Data extraction · Task extraction · Checklists · Automated responses
 
-**Stack:** `n8n` `Gmail` `OpenAI` `Google Sheets` `the company API`
+**Stack:** `n8n` `Gmail` `OpenAI` `Google Sheets` `Internal API`
 
 👉 [**View Project →**](./HR-Email-Automation)
 
@@ -91,7 +91,7 @@ Automated customer onboarding workflow that routes new customers, assigns them t
 
 **Highlights:** Webhook intake · Shipment-based routing · Round Robin assignment · CRM cards · Checklists
 
-**Stack:** `n8n` `the company API` `Webhooks` `JavaScript` `REST APIs`
+**Stack:** `n8n` `Internal API` `Webhooks` `JavaScript` `REST APIs`
 
 👉 [**View Project →**](./New-Customer-CRM)
 
