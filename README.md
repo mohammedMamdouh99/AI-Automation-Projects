@@ -53,7 +53,7 @@ Real-time AI moderation system for analyzing shipment chat messages and applying
 
 AI-powered HR email processing workflow that converts incoming requests into structured operational tasks.
 
-**Highlights:** Gmail monitoring · AI classification · Data extraction · Task extraction · Checklists · Automated responses
+**Highlights:** Gmail monitoring · AI classification · Data extraction · Task creation · Checklists · Automated responses
 
 **Stack:** `n8n` `Gmail` `OpenAI` `Google Sheets` `Internal API`
 
