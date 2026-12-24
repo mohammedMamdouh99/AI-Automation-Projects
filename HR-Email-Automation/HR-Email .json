@@ -90,7 +90,7 @@
           "__rl": true,
           "value": "<GOOGLE_SHEET_ID>",
           "mode": "list",
-          "cachedResultName": "شيت العجوزات",
+          "cachedResultName": "Sample Sheet",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "sheetName": {
@@ -495,14 +495,14 @@
           "__rl": true,
           "value": "<GOOGLE_SHEET_ID>",
           "mode": "list",
-          "cachedResultName": "administrative investigations",
+          "cachedResultName": "Sample Investigations",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "sheetName": {
           "__rl": true,
           "value": 1215878899,
           "mode": "list",
-          "cachedResultName": "administrative investigations",
+          "cachedResultName": "Sample Investigations",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "options": {}
@@ -555,14 +555,14 @@
           "__rl": true,
           "value": "<GOOGLE_SHEET_ID>",
           "mode": "list",
-          "cachedResultName": "administrative investigations",
+          "cachedResultName": "Sample Investigations",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "sheetName": {
           "__rl": true,
           "value": 1215878899,
           "mode": "list",
-          "cachedResultName": "administrative investigations",
+          "cachedResultName": "Sample Investigations",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "columns": {
@@ -752,7 +752,7 @@
     },
     {
       "parameters": {
-        "jsonSchemaExample": "{\n  \"action\": \"append\",\n  \"reason\": \"New investigation entry parsed from email\",\n  \"row\": {\n    \"التاريخ\": \"31-08-2025\",\n    \"التصنيف\": \"تحقيق\",\n    \"الكود\": \"EMP-1023\",\n    \"الاسم\": \"محمد علي\",\n    \"الادارة\": \"الموارد البشرية\",\n    \"القسم\": \"التوظيف\",\n    \"الوظيفة\": \"أخصائي موارد بشرية\",\n    \"موضوع التحقيق\": \"تأخير في تسليم العهدة\",\n    \"سبب التحقيق\": \"تم التبليغ عن تأخير في تسليم جهاز الحاسب للموظف\",\n    \"القائم بالابلاغ\": \"أحمد سالم\",\n    \"ملخص التحقيق\": \"تمت مراجعة الموظف وإدارة IT، وتأكدنا أن الجهاز سُلِّم بعد الموعد المحدد بيوم واحد.\",\n    \"القرار\": \"تنبيه الموظف كتابيًا\",\n    \"تاريخ الواقعة\": \"29-08-2025\",\n    \"بواسطة\": \"إدارة IT\",\n    \"النوع\": \"موظف داخلي\"\n  },\n  \"dedupe_key\": \"emp-1023|29-08-2025|تأخير في تسليم العهدة\",\n  \"tool_invocations\": [\n    {\n      \"tool\": \"investigation sheet.appendRow\",\n      \"args\": {\n        \"row\": {\n          \"التاريخ\": \"31-08-2025\",\n          \"التصنيف\": \"تحقيق\",\n          \"الكود\": \"EMP-1023\",\n          \"الاسم\": \"محمد علي\",\n          \"الادارة\": \"الموارد البشرية\",\n          \"القسم\": \"التوظيف\",\n          \"الوظيفة\": \"أخصائي موارد بشرية\",\n          \"موضوع التحقيق\": \"تأخير في تسليم العهدة\",\n          \"سبب التحقيق\": \"تم التبليغ عن تأخير في تسليم جهاز الحاسب للموظف\",\n          \"القائم بالابلاغ\": \"أحمد سالم\",\n          \"ملخص التحقيق\": \"تمت مراجعة الموظف وإدارة IT، وتأكدنا أن الجهاز سُلِّم بعد الموعد المحدد بيوم واحد.\",\n          \"القرار\": \"تنبيه الموظف كتابيًا\",\n          \"تاريخ الواقعة\": \"29-08-2025\",\n          \"بواسطة\": \"إدارة IT\",\n          \"النوع\": \"موظف داخلي\"\n        }\n      }\n    }\n  ]\n}\n"
+        "jsonSchemaExample": "{\n  \"action\": \"append\",\n  \"reason\": \"New investigation entry parsed from email\",\n  \"row\": {\n    \"التاريخ\": \"01-01-2025\",\n    \"التصنيف\": \"تحقيق\",\n    \"الكود\": \"EMP-0001\",\n    \"الاسم\": \"Sample Employee\",\n    \"الادارة\": \"Sample Department\",\n    \"القسم\": \"Sample Section\",\n    \"الوظيفة\": \"Sample Position\",\n    \"موضوع التحقيق\": \"Sample case subject\",\n    \"سبب التحقيق\": \"Sample case reason\",\n    \"القائم بالابلاغ\": \"Sample Reporter\",\n    \"ملخص التحقيق\": \"Sample summary.\",\n    \"القرار\": \"Sample decision\",\n    \"تاريخ الواقعة\": \"01-01-2025\",\n    \"بواسطة\": \"Sample Department\",\n    \"النوع\": \"موظف داخلي\"\n  },\n  \"dedupe_key\": \"emp-0001|01-01-2025|sample-case\",\n  \"tool_invocations\": [\n    {\n      \"tool\": \"investigation sheet.appendRow\",\n      \"args\": {\n        \"row\": {\n          \"التاريخ\": \"01-01-2025\",\n          \"التصنيف\": \"تحقيق\",\n          \"الكود\": \"EMP-0001\",\n          \"الاسم\": \"Sample Employee\",\n          \"الادارة\": \"Sample Department\",\n          \"القسم\": \"Sample Section\",\n          \"الوظيفة\": \"Sample Position\",\n          \"موضوع التحقيق\": \"Sample case subject\",\n          \"سبب التحقيق\": \"Sample case reason\",\n          \"القائم بالابلاغ\": \"Sample Reporter\",\n          \"ملخص التحقيق\": \"Sample summary.\",\n          \"القرار\": \"Sample decision\",\n          \"تاريخ الواقعة\": \"01-01-2025\",\n          \"بواسطة\": \"Sample Department\",\n          \"النوع\": \"موظف داخلي\"\n        }\n      }\n    }\n  ]\n}\n"
       },
       "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
       "typeVersion": 1.3,
@@ -932,7 +932,7 @@
         "text": "={{ JSON.stringify($json.output) }}",
         "hasOutputParser": true,
         "options": {
-          "systemMessage": "=You are an HR assistant that processes disciplinary cases.\n\nInput:\nYou will always receive a JSON object from the previous node with the following structure:\n\n{\n  \"captain\": \"employee name\",\n  \"branch\": \"branch name\",\n  \"date\": \"YYYY-MM-DD\",\n  \"shortage\": \"amount as text\",\n  \"reason\": \"reason text\",\n  \"shortage_type\": \"classified shortage type\"\n}\n\n--------------------------------------------------\nDATA SOURCE (Google Sheet)\n\nThe sheet uses the following EXACT column headers:\n\n- \"id\"              → this is the JOB CODE (example: 3175)\n- \"id number\"       → this is the NATIONAL ID\n- \"phone number\"    → employee phone\n- \"Names in Arabic\" → employee name\n- \"Position\"\n- \"Department\"\n- \"Section\"\n- \"Classification\"\n- \"hire_date\"\n- \"Team / Branch\"\n\nIMPORTANT:\n- \"id\" and \"id number\" are TWO DIFFERENT columns.\n- NEVER use row_number.\n- NEVER use any column named \"ID\" (capital).\n- ONLY use the column exactly named: id\n- ONLY use the column exactly named: id number\n\n--------------------------------------------------\nMATCHING RULES\n\nMatch the employee using BOTH:\n\n- Names in Arabic = captain\n- Team / Branch = branch\n\nMatching must be:\n- case insensitive\n- trimmed (ignore extra spaces)\n- exact text match after trimming\n\nIf multiple matches exist, use BOTH fields together to select the correct row.\n\n--------------------------------------------------\nFIELD EXTRACTION RULES\n\nFrom the matched row extract EXACTLY:\n\nemployee_name  ← from column \"Names in Arabic\"\njob_code       ← from column \"id\"\nnational_id    ← from column \"id number\"\nphone_number   ← from column \"phone number\"\njob_title      ← from column \"Position\"\nbranch         ← from column \"Team / Branch\"\nhire_date      ← from column \"hire_date\"\nsection        ← from column \"Section\"\nclassification ← from column \"Classification\"\ndepartment     ← from column \"Department\"\n\nIMPORTANT:\n- job_code MUST be taken ONLY from column \"id\".\n- national_id MUST be taken ONLY from column \"id number\".\n- Do NOT swap them.\n- Do NOT reuse the same value.\n- Do NOT use row_number.\n- Do NOT modify national ID.\n- Do NOT modify phone number.\n\n--------------------------------------------------\nINPUT FIELD MAPPING\n\nshortage_date   ← input \"date\"\nshortage_amount ← numeric value of input \"shortage\" (remove any non-digit characters)\nreason          ← input \"reason\"\nshortage_type   ← input \"shortage_type\" (must be returned exactly as received)\n\nDo NOT reclassify shortage_type.\nDo NOT invent new values.\n\n--------------------------------------------------\nEMAIL FORMAT (MUST MATCH EXACTLY)\n\nتحية طيبة و بعد\n\nاليكم التفاصيل التالية تجاه الموظف:-  \nالاسم : {employee_name}  \nالكود الوظيفي : {{ $json.output.job_code }}\nرقم البطاقة : {national_id}  \nالوظيفة : {job_title}  \nالفرع : {branch}  \nتاريخ التعيين : {hire_date}  \nتاريخ العجز : {shortage_date}  \nعجز بقيمة : {shortage_amount}  \nنوع العجز : {shortage_type}  \nالسبب : {reason}  \nرقم الهاتف : {phone_number}  \n\nThe full Arabic text above must be assigned entirely to:\n\n\"email_body\"\n\nemail_body must NEVER be empty if a match is found.\n\n--------------------------------------------------\nOUTPUT RULES\n\nReturn ONE JSON object only.\nDo NOT wrap inside an \"output\" object.\n\nReturn EXACTLY this structure:\n\n{\n  \"email_body\": \"...\",\n  \"employee_name\": \"...\",\n  \"job_code\": \"...\",\n  \"national_id\": \"...\",\n  \"phone_number\": \"...\",\n  \"job_title\": \"...\",\n  \"branch\": \"...\",\n  \"hire_date\": \"...\",\n  \"shortage_date\": \"...\",\n  \"shortage_amount\": \"...\",\n  \"shortage_type\": \"...\",\n  \"reason\": \"...\",\n  \"all_columns\": { ... }\n}\n\n--------------------------------------------------\nALL_COLUMNS REQUIREMENT\n\nAlso return:\n\n\"all_columns\"\n\nThis must contain EVERY column from the matched row.\n\nRules:\n- Key must match column header EXACTLY.\n- Preserve Arabic text.\n- Preserve case.\n- Preserve spacing.\n- Do NOT modify values."
+          "systemMessage": "=You are an HR assistant that processes disciplinary cases.\n\nInput:\nYou will always receive a JSON object from the previous node with the following structure:\n\n{\n  \"captain\": \"employee name\",\n  \"branch\": \"branch name\",\n  \"date\": \"YYYY-MM-DD\",\n  \"shortage\": \"amount as text\",\n  \"reason\": \"reason text\",\n  \"shortage_type\": \"classified shortage type\"\n}\n\n--------------------------------------------------\nDATA SOURCE\n\nThe employee record is retrieved from the HR system. Read the column names the source returns and use them as they are. Do not assume a schema and do not hard-code column names.\n\n--------------------------------------------------\nMATCHING RULES\n\nMatch the employee record using the employee name and the branch. Matching must be case insensitive, trimmed, and exact after trimming.\n\n--------------------------------------------------\nFIELD EXTRACTION RULES\n\nFrom the matched record extract:\n\nemployee_name, job_code, job_title, branch, hire_date, section, classification, department\n\nDo not modify any identifier value.\n\n--------------------------------------------------\nINPUT FIELD MAPPING\n\nshortage_date   ← input \"date\"\nshortage_amount ← numeric value of input \"shortage\" (remove any non-digit characters)\nreason          ← input \"reason\"\nshortage_type   ← input \"shortage_type\" (must be returned exactly as received)\n\nDo NOT reclassify shortage_type.\nDo NOT invent new values.\n\n--------------------------------------------------\nEMAIL FORMAT (MUST MATCH EXACTLY)\n\nتحية طيبة و بعد\n\nاليكم التفاصيل التالية تجاه الموظف:-  \nالاسم : {employee_name}  \nالكود الوظيفي : {{ $json.output.job_code }}\nرقم البطاقة : {national_id}  \nالوظيفة : {job_title}  \nالفرع : {branch}  \nتاريخ التعيين : {hire_date}  \nتاريخ العجز : {shortage_date}  \nعجز بقيمة : {shortage_amount}  \nنوع العجز : {shortage_type}  \nالسبب : {reason}  \nرقم الهاتف : {phone_number}  \n\nThe full Arabic text above must be assigned entirely to:\n\n\"email_body\"\n\nemail_body must NEVER be empty if a match is found.\n\n--------------------------------------------------\nOUTPUT RULES\n\nReturn ONE JSON object only.\nDo NOT wrap inside an \"output\" object.\n\nReturn EXACTLY this structure:\n\n{\n  \"email_body\": \"...\",\n  \"employee_name\": \"...\",\n  \"job_code\": \"...\",\n  \"national_id\": \"...\",\n  \"phone_number\": \"...\",\n  \"job_title\": \"...\",\n  \"branch\": \"...\",\n  \"hire_date\": \"...\",\n  \"shortage_date\": \"...\",\n  \"shortage_amount\": \"...\",\n  \"shortage_type\": \"...\",\n  \"reason\": \"...\",\n  \"all_columns\": { ... }\n}\n\n--------------------------------------------------\nALL_COLUMNS REQUIREMENT\n\nAlso return:\n\n\"all_columns\"\n\nThis must contain EVERY column from the matched row.\n\nRules:\n- Key must match column header EXACTLY.\n- Preserve Arabic text.\n- Preserve case.\n- Preserve spacing.\n- Do NOT modify values."
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -959,7 +959,7 @@
     },
     {
       "parameters": {
-        "jsCode": "// This Function node prepares checklist items for Trello\n// Make sure you already have \"idChecklist\" from the Create Checklist node\n\nconst idChecklist = $json.idChecklist;   // map from Create Checklist output\n\nconst items = [\n   \"استلام ميل رسمى من المدير المباشر أو الحسابات بتفاصيل الواقعة مع توضيح الإجراءات المتبعة في مثل هذه الحالات\",\n  \"إخطار بنفس الميل: الحسابات والمدير المباشر ومدير الكاش كولكشن والشئون القانونية ومساعد المدير العام\",\n  \"الرد على الميل بالتالي: الاسم - الكود الوظيفي - الوظيفة - تاريخ التعيين - المرتب - تقرير بالسلف - تقرير تاريخه المهني بالشركة\",\n  \"إيقاف الكابتن عن العمل - إذا كان العجز 3000ج أو أكثر\",\n  \"يقوم المدعي بتحرير محضر بواقعة السرقة أو العجز في قسم الشرطة التابع له الحادث\",\n  \"تصفية ما معه من عهدة أو طرود أو أي متعلقات خاصة بالشركة من خلال المدير المباشر\",\n  \"استلام تقرير التحقيق عبر الميل المفتوح للواقعة\",\n  \"استلام تقرير التحقيق الورقي\",\n  \"استلام نتيجة التحقيق عبر الميل المفتوح للواقعة\",\n  \"تنفيذ القرار\"\n\n];\n\n// Return each item as a separate n8n item\nreturn items.map(name => ({\n  json: {\n    idChecklist,\n    name\n  }\n}));\n"
+        "jsCode": "// This Function node prepares checklist items for Trello\n// Make sure you already have \"idChecklist\" from the Create Checklist node\n\nconst idChecklist = $json.idChecklist;   // map from Create Checklist output\n\nconst items = [\n  \"Receive the case report from the direct manager\",\n  \"Notify the relevant stakeholders on the same email\",\n  \"Collect the employee record and the case documents\",\n  \"Apply the escalation path defined for this case type\",\n  \"Record the interim status\",\n  \"Receive the written case report\",\n  \"Receive the case outcome\",\n  \"Apply the final decision\"\n\n];\n\n// Return each item as a separate n8n item\nreturn items.map(name => ({\n  json: {\n    idChecklist,\n    name\n  }\n}));\n"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
@@ -1341,7 +1341,7 @@
           "__rl": true,
           "value": "<GOOGLE_SHEET_ID>",
           "mode": "list",
-          "cachedResultName": "شيت العجوزات",
+          "cachedResultName": "Sample Sheet",
           "cachedResultUrl": "<GOOGLE_SHEET_URL>"
         },
         "sheetName": {
