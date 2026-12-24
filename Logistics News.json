@@ -70,13 +70,13 @@
       "credentials": {
         "openAiApi": {
           "id": "ABrrjVVx22morxnN",
-          "name": "Company Tokens"
+          "name": "OpenAI Account"
         }
       }
     },
     {
       "parameters": {
-        "chatId": "622030302",
+        "chatId": "000000000",
         "text": "={{ $json.text }}",
         "additionalFields": {
           "appendAttribution": false,
@@ -95,7 +95,7 @@
       "credentials": {
         "telegramApi": {
           "id": "POeP4Hy5cJNBMsE3",
-          "name": "LogisticsNews qassem"
+          "name": "Telegram Account"
         }
       }
     },
